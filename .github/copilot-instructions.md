@@ -8,7 +8,7 @@ reusable Ansible roles.
 
 Key contents:
 
-- **Ansible role structure**: Standard role directories (tasks, handlers, templates, defaults, vars, meta)
+- **Ansible role structure**: Standard role directories (tasks, handlers, defaults, vars, meta)
 - **CI/CD workflows**: Pre-commit checks, linting, Molecule testing
 - **Agent configurations**: `AGENTS.md` and workflow metadata for AI coding assistants
 
@@ -110,7 +110,7 @@ runtime and as the source of required controller-side dependencies.
 ├── meta/                    # Role metadata and dependencies
 ├── molecule/                # Molecule test scenarios
 ├── tasks/                   # Main role tasks
-├── templates/               # Jinja2 templates
+├── tests/                   # Docker-based test playbooks and inventory
 ├── vars/                    # Role variables
 ├── AGENTS.md                # AI agent guidance
 └── README.md                # Repository documentation
